@@ -30,6 +30,7 @@ https://raw.githubusercontent.com/LeiyuG/surge-icons/4bb2494/BabyBlue/IconSet/MY
 https://raw.githubusercontent.com/LeiyuG/surge-icons/4bb2494/BabyBlue/IconSet/Magic.png
 https://raw.githubusercontent.com/LeiyuG/surge-icons/4bb2494/BabyBlue/IconSet/Microsoft.png
 https://raw.githubusercontent.com/LeiyuG/surge-icons/4bb2494/BabyBlue/IconSet/Netflix_Letter.png
+https://raw.githubusercontent.com/LeiyuG/surge-icons/5bfaeae/BabyBlue/IconSet/OKX.png
 https://raw.githubusercontent.com/LeiyuG/surge-icons/4bb2494/BabyBlue/IconSet/PayPal.png
 https://raw.githubusercontent.com/LeiyuG/surge-icons/4bb2494/BabyBlue/IconSet/Proxy.png
 https://raw.githubusercontent.com/LeiyuG/surge-icons/4bb2494/BabyBlue/IconSet/SG.png
