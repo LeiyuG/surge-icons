@@ -1,8 +1,8 @@
 # Surge Icons
 
-给 Surge 策略组用的图标，共 50 个，256×256 透明 PNG。
+给 Surge 策略组用的 256×256 透明 PNG 图标。
 
-有两种配色，图形和大小相同，文件分开存放：
+柔和蓝有 50 枚图标，Baby Blue 另有 Stripe 和 OKX。
 
 | 配色 | 颜色 | 文件夹 |
 | --- | --- | --- |
@@ -19,7 +19,7 @@
 
 ## 文件
 
-- `IconSet/`、`BabyBlue/IconSet/`：两套图标，文件名一一对应。
+- `IconSet/`、`BabyBlue/IconSet/`：两套图标，同款使用相同的文件名。
 - `Preview/`、`BabyBlue/Preview/`：各自的预览图。
 - `icon-links.txt`、`group-icon-links.json`：柔和蓝的图标链接和策略组对应关系。Baby Blue 的同名文件放在 `BabyBlue/` 下。
 - `Original/`：原始素材。来源地址见 `sources.json`、`original-png-links.txt`、`official-logo-sources.json` 和 `Original/Compact/sources.json`。
